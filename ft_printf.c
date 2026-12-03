@@ -6,7 +6,7 @@
 /*   By: yfarhat <yfarhat@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/17 16:01:58 by yfarhat           #+#    #+#             */
-/*   Updated: 2026/11/24 16:45:19 by yfarhat          ###   ########.fr       */
+/*   Updated: 2026/11/26 14:23:19 by yfarhat          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,26 +87,3 @@ int	ft_printf(char const *format, ...)
 	va_end(args);
 	return (check);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	int	count_his;
-	int	count_mine;
-
-	// int n = -42;
-	// int N = 1;
-	// char *s = "nice";
-	// close(1);
-	// char **p;
-	// int *x;
-	count_mine = ft_printf("integer %i", 1337);
-	printf("\n");
-	count_his = printf("integer %i", 1337);
-	// dprintf(2, "count : %d\n", count);
-	printf("\n");
-	printf("count mine : %d\n", count_mine);
-	printf("count his: %d\n", count_his);
-}
-*/

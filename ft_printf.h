@@ -23,7 +23,6 @@ int			ft_log_char(va_list *args);
 int			ft_log_str(va_list *args);
 int			ft_log_percent(va_list *args);
 int			ft_log_i(va_list *args);
-void		init_table(t_fmt_fn arr[128]);
 int			ft_printf(char const *format, ...);
 int			ft_u(va_list *args);
 int			ft_small_x(va_list *args);
